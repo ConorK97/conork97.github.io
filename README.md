@@ -4,5 +4,5 @@ Hosting my first live website, CV page is up next.
 ## Last Updated
 
 <!--LAST_UPDATED-->
-2026-12-24 07:36 UTC
+2026-12-25 07:49 UTC
 <!--/LAST_UPDATED-->
